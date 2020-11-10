@@ -2,13 +2,6 @@
 
 ## Introducción: caos, procesos, agilidad
 
-#### Crisis  de Software (1968)
-> Ejecución de proyectos tardía
-> Desbordamiento de costes
-> Sin funcionar correctamente
-
----
-
 * Desarrollo software tiene un entorno muy cambiante.
 	 * Ley Moore:
 		* Incremento capacidad de operación
@@ -36,6 +29,13 @@
 	* [Agilealliance](https://www.agilealliance.org/)
 	* Alternativa de las metodologías formales:
 ___
+
+#### Crisis  de Software (1968)
+> Ejecución de proyectos tardía
+> Desbordamiento de costes
+> Sin funcionar correctamente
+
+---
 
 ## El manifiesto ágil
 ### 4 pilares
