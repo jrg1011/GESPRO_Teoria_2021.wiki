@@ -13,3 +13,4 @@ Repositorio a emplear por los alumnos de la asignatura de Gestión de Proyectos 
 
 # [Wiki](https://github.com/jrg1011/GESPRO_Teoria_2021/wiki)
  1. [Introducción y el Manifiesto Ágil](https://github.com/jrg1011/GESPRO_Teoria_2021/wiki/Introducci%C3%B3n-y-el-Manifiesto-%C3%81gil)
+ 2. [Nuevo escenario y Gestión de Proyectos Ágil](https://github.com/jrg1011/GESPRO_Teoria_2021/wiki/Nuevo-escenario-y-Gesti%C3%B3n-de-Proyectos-%C3%81gil)
