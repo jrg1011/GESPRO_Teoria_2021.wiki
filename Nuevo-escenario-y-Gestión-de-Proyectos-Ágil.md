@@ -47,8 +47,8 @@
  - Ciclo del desarrollo ágil:
 	- Concepto
 	- Especulación
-	 - Exploración
-	 - Revisión
+	- Exploración
+	- Revisión
 	- Cierre
 ![Ciclo del desarrollo ágil](https://i.imgur.com/h5GZRdG.png)
  - Principales modelos de gestión ágil:
