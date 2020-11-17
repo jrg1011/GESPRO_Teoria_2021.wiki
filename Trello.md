@@ -22,3 +22,5 @@
  Incorporación de tarjetas:
  * Tarjeta representa tarea.
  * Funcionamiento similar (tarjetas/post-it).
+
+Trabajo realizado en clase: [Proyecto](https://i.imgur.com/a81YIU1.png)
