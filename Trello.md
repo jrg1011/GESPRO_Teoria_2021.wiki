@@ -1,7 +1,8 @@
 ## Introducción a Trello.
 * Planificación del trabajo de forma natural.
 * Necesidad de herramientas.
-* ![Tablero Kanban](https://lh3.googleusercontent.com/uy0NVGgCGh8BAHyO3rjPu2dTzSpZGb_gJvSnA_y_cfK5SVMIo3H13eZyZ0G4e7IFEnMns4xPRR6AOECYh028YB2YKvj3xqsRs_IPNs3PwVPnBemuulV3oaaD2aa6dj9VuCJ9j-tk)
+* Tablero Kanban
+![Tablero Kanban](https://lh3.googleusercontent.com/uy0NVGgCGh8BAHyO3rjPu2dTzSpZGb_gJvSnA_y_cfK5SVMIo3H13eZyZ0G4e7IFEnMns4xPRR6AOECYh028YB2YKvj3xqsRs_IPNs3PwVPnBemuulV3oaaD2aa6dj9VuCJ9j-tk)
 * ¿Qué es Trello?
   * Herramienta colaborativa para organizar proyectos.
   * Permite asignación de tareas, con fechas y responsabilidades.
