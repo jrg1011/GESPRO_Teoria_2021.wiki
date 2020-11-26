@@ -15,5 +15,4 @@ Repositorio a emplear por los alumnos de la asignatura de Gestión de Proyectos 
  1. [Introducción y el Manifiesto Ágil](https://github.com/jrg1011/GESPRO_Teoria_2021/wiki/Introducci%C3%B3n-y-el-Manifiesto-%C3%81gil)
  2. [Nuevo escenario y Gestión de Proyectos Ágil](https://github.com/jrg1011/GESPRO_Teoria_2021/wiki/Nuevo-escenario-y-Gesti%C3%B3n-de-Proyectos-%C3%81gil)
 3. [Trello](https://github.com/jrg1011/GESPRO_Teoria_2021/wiki/Trello)
-4. []
-5.- []
+4. [Introducción al Model SCRUM](https://github.com/jrg1011/GESPRO_Teoria_2021/wiki/Introducci%C3%B3n-al-modelo-SCRUM)
